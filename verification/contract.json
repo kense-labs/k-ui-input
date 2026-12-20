@@ -1,0 +1,8 @@
+{
+  "scope": "界面输入事件捕获与冒泡分发器，遵循捕获->目标->冒泡三阶段并在 stop_propagation 时立即截断传播链。",
+  "domain": "节点深度、禁用标志与捕获/目标停止传播组合共 48 组事件分发验证。",
+  "mutant": [
+    "    if stop_at_capture {",
+    "    if false {"
+  ]
+}
