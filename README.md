@@ -1,6 +1,6 @@
 # k-ui-input
 
-K1208 · 输入事件分发 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1208 · 输入事件分发 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 界面输入事件捕获与冒泡分发器，遵循捕获->目标->冒泡三阶段并在 stop_propagation 时立即截断传播链。
 
@@ -11,7 +11,7 @@ K1208 · 输入事件分发 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import ui_input;`：
 
 ```sh
-k add kense-labs/k-ui-input --version "^0.1.0"
+k add kense-labs/k-ui-input --version "^0.1.1"
 k lock
 k audit
 ```
