@@ -1,7 +1,7 @@
 namespace ui_input;
 
 import std;
-import .internal.core;
+import .internal.ui_input_core;
 
 struct DispatchResult {
     ok:             bool = false,
@@ -28,7 +28,7 @@ fn dispatch_input(depth: i64, target_disabled: bool, stop_at_capture: bool, bubb
     if stop_at_capture {
         return DispatchResult { ok: true, rc: 0, reached_target: false, visited: 1, phase: 1 };
     }
-    let hops = core::total_hops(depth, bubbles);
+    let hops = ui_input_core::total_hops(depth, bubbles);
     let end_phase = if bubbles && depth > 1 { 3 } else { 2 };
     return DispatchResult { ok: true, rc: 0, reached_target: true, visited: hops, phase: end_phase };
 }
