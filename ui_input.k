@@ -11,14 +11,14 @@ struct DispatchResult {
     phase:          i64  = 0,
 }
 
-fn input_diagnostic(rc: i64) -> const u8[:] {
+inline fn input_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_event_path"; }
     if rc == 2 { return "target_disabled"; }
     return "unknown_error";
 }
 
-fn dispatch_input(depth: i64, target_disabled: bool, stop_at_capture: bool, bubbles: bool) -> DispatchResult {
+inline fn dispatch_input(depth: i64, target_disabled: bool, stop_at_capture: bool, bubbles: bool) -> DispatchResult {
     if depth <= 0 || depth > 32 {
         return DispatchResult { ok: false, rc: 1, .. };
     }
